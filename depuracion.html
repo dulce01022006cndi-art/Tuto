@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Depuración y Seguridad — Tutorial App</title>
+  <link rel="stylesheet" href="css/depuracion.css">
+</head>
+<body>
+  <main class="wrap">
+    <a class="back" href="index.html">← Volver</a>
+    <h1>Depuración y seguridad en el desarrollo de Apps</h1>
+
+    <section>
+      <h2>Herramientas de depuración</h2>
+      <ul>
+        <li><strong>DevTools:</strong> consola, network, performance, memory — útil para debugging web y PWA.</li>
+        <li><strong>Android Studio / Xcode:</strong> logs, breakpoints, profiling, inspección de UI nativa.</li>
+        <li><strong>Herramientas de reporte:</strong> Sentry, Crashlytics para recibir crashes reales en producción.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Uso de registros del sistema</h2>
+      <p>Revisar logs con filtros, buscar stack traces y reproducir fallos en ambientes controlados. Añadir métricas y eventos para entender comportamiento (analytics).</p>
+    </section>
+
+    <section>
+      <h2>Refactor y prácticas de código</h2>
+      <ul>
+        <li>Mantener código modular, pequeño y testeable.</li>
+        <li>Escribir pruebas unitarias y de integración.</li>
+        <li>Hacer code review y usar linting (ESLint, ktlint, SwiftLint).</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Mecanismos de seguridad</h2>
+      <ul>
+        <li>Permisos mínimos: solicitar sólo lo necesario.</li>
+        <li>Almacenamiento seguro: Keychain (iOS), Keystore (Android) para credenciales; evitar guardar contraseñas planas en localStorage.</li>
+        <li>Cifrado de datos sensibles en tránsito (HTTPS/TLS) y en reposo si aplica.</li>
+        <li>Autenticación con proveedores: OAuth2, OpenID Connect; tokens con expiración y refresh tokens seguros.</li>
+      </ul>
+    </section>
+
+    <section class="refs">
+      <h3>Lecturas</h3>
+      <ul>
+        <li>OWASP Mobile Top 10 — seguridad móvil.</li>
+        <li>Guías de buenas prácticas de seguridad de Google y Apple.</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>

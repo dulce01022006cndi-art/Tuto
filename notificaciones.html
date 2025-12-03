@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Servicios y Notificaciones — Tutorial App</title>
+  <link rel="stylesheet" href="css/notificaciones.css">
+</head>
+<body>
+  <main class="wrap">
+    <a class="back" href="index.html">← Volver</a>
+    <h1>Servicios, notificaciones y tareas en segundo plano</h1>
+
+    <section>
+      <h2>Tareas en segundo plano</h2>
+      <p>En móvil, las tareas en segundo plano permiten ejecutar trabajo mientras la app no está en primer plano: sincronización de datos, reproducción de audio, geo-fencing, etc. En Android existen <em>Foreground services</em> y <em>WorkManager</em>. En iOS existen mecanismos limitados (Background Fetch, Background Tasks, silent push).</p>
+    </section>
+
+    <section>
+      <h2>Notificaciones (push)</h2>
+      <p>Las notificaciones push permiten enviar mensajes desde un servidor a un dispositivo incluso cuando la app no está abierta. En la web se usan <strong>Push API</strong> + <strong>Service Workers</strong>. El flujo general:</p>
+      <ol>
+        <li>El cliente se suscribe al servicio de push (generando un endpoint único).</li>
+        <li>El servidor guarda esa suscripción y envía notificaciones a través de proveedores (FCM — Firebase Cloud Messaging para Android/web; APNs para iOS).</li>
+        <li>El Service Worker recibe la notificación y la muestra con la API de Notifications.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Manejo de permisos</h2>
+      <p>Las notificaciones requieren permiso del usuario. Siempre solicita permiso en contexto claro y explica por qué se necesitan.</p>
+    </section>
+
+    <section>
+      <h2>Ejemplo mínimo (Web Push)</h2>
+<pre><code>// En service worker
+self.addEventListener('push', event => {
+  const data = event.data?.json() || {title:'Título', body:'Mensaje'};
+  event.waitUntil(self.registration.showNotification(data.title, { body: data.body }));
+});
+</code></pre>
+      <p>El servidor deberá enviar el push usando la suscripción (endpoint + claves); FCM o librerías como web-push ayudan a firmar las peticiones.</p>
+    </section>
+
+    <section class="refs">
+      <h3>Referencias</h3>
+      <ul>
+        <li>Firebase Cloud Messaging (FCM) — para Android y web.</li>
+        <li>APNs — Apple Push Notification service (iOS).</li>
+        <li>MDN — Push API y Notifications API.</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,9 @@
+{
+  "name": "Tutorial App",
+  "short_name": "Tutorial",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#e11d48",
+  "icons": []
+}

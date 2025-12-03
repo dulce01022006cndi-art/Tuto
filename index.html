@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tutorial App — Principal</title>
+  <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <a href="index.html" class="logo">❤️ Tutorial App</a>
+    </div>
+    <nav class="top-nav">
+      <a href="register.html">Registrarse</a>
+      <a href="login.html">Iniciar sesión</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Actividad (24112025) — Convertir web en App</h1>
+      <p class="lead">Este tutorial explica cómo crear una página que permita <strong>login</strong>, <strong>conecte una BD</strong> (ejemplo local) y <strong>funcione offline</strong> como PWA. Está compuesto por <strong>HTML, CSS y JavaScript</strong>.</p>
+
+      <div class="yellow-box">
+        <p>La página debe permitir <strong>login</strong>.</p>
+        <p>Conectar una <strong>BD</strong>.</p>
+        <p>Y al convertirla en App debe funcionar <strong>offline</strong>.</p>
+        <p>Debe estar compuesto por <strong>HTML, CSS y JavaScript</strong>.</p>
+      </div>
+    </section>
+
+    <section class="grid">
+      <a class="card" href="sensores.html">Gestión de sensores</a>
+      <a class="card" href="notificaciones.html">Servicios y notificaciones</a>
+      <a class="card" href="librerias.html">Librerías y toolkits</a>
+      <a class="card" href="depuracion.html">Depuración y seguridad</a>
+      <a class="card" href="empaquetado.html">Empaquetado y despliegue</a>
+      <a class="card" href="plataformas.html">Plataformas y canales</a>
+    </section>
+
+    <section class="how-it-works">
+      <h2>Cómo funciona el login y la "BD" de ejemplo</h2>
+      <p>Este proyecto usa <code>localStorage</code> como ejemplo de almacenamiento local (no es una base de datos real de producción). Para producción se recomienda usar un backend (Node/Express, Django, PHP, etc.) y una base de datos (MySQL, PostgreSQL, Firebase...).</p>
+      <p>La contraseña se guarda como hash SHA-256 en el lado cliente sólo a modo educativo (en producción el hashing y la gestión deben ocurrir en servidor con sal y algoritmos como Argon2/PBKDF2).</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">&copy; 2025 Tutorial App • Hecho con ❤️🤍</footer>
+
+  <script src="js/auth.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

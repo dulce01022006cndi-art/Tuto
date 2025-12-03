@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Login — Tutorial App</title>
+  <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+  <main class="card">
+    <h2>Iniciar sesión</h2>
+    <form id="loginForm">
+      <label>Correo
+        <input name="email" id="loginEmail" type="email" required>
+      </label>
+
+      <label>Contraseña
+        <input name="password" id="loginPassword" type="password" required>
+      </label>
+
+      <button type="submit">Entrar</button>
+      <p id="loginMsg" class="msg"></p>
+    </form>
+
+    <p class="small">¿No tienes cuenta? <a href="register.html">Regístrate</a></p>
+    <a class="back" href="index.html">← Volver</a>
+  </main>
+
+  <script src="js/auth.js"></script>
+</body>
+</html>

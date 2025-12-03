@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Registro — Tutorial App</title>
+  <link rel="stylesheet" href="css/register.css">
+</head>
+<body>
+  <main class="card">
+    <h2>Crear cuenta</h2>
+    <form id="registerForm">
+      <label>Nombre completo
+        <input name="name" id="name" required minlength="3" />
+      </label>
+
+      <label>Correo electrónico
+        <input name="email" id="email" type="email" required />
+      </label>
+
+      <label>Contraseña
+        <input name="password" id="password" type="password" required minlength="6" />
+      </label>
+
+      <button type="submit">Registrarme</button>
+      <p class="msg" id="regMsg"></p>
+    </form>
+
+    <p class="small">¿Ya tienes cuenta? <a href="login.html">Inicia sesión</a></p>
+    <a class="back" href="index.html">← Volver</a>
+  </main>
+
+  <script src="js/auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+:root{--red:#e11d48}
+*{box-sizing:border-box;font-family:Inter,Arial,sans-serif}
+body{margin:0;background:#fff;color:#111}
+.wrap{max-width:900px;margin:24px auto;padding:20px}
+.back{display:inline-block;margin-bottom:12px;color:#444;text-decoration:none}
+h1{color:var(--red);margin:4px 0 12px}
+h2{margin-top:14px;color:#222}
+pre{background:#f7f7f7;padding:12px;border-radius:8px;overflow:auto}
+.refs{margin-top:18px;padding-top:10px;border-top:1px dashed #eee}

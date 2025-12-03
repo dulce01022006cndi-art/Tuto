@@ -1,0 +1,19 @@
+body {
+    background: #121212;
+    color: white;
+    font-family: Poppins;
+    padding: 40px;
+}
+
+h1 {
+    color: #ff4e50;
+}
+
+h2 {
+    margin-top: 30px;
+    color: #fc6767;
+}
+
+ul li {
+    margin-bottom: 10px;
+}

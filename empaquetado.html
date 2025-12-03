@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Empaquetado y despliegue — Tutorial App</title>
+  <link rel="stylesheet" href="css/empaquetado.css">
+</head>
+<body>
+  <main class="wrap">
+    <a class="back" href="index.html">← Volver</a>
+    <h1>Herramientas para empaquetado y despliegue</h1>
+
+    <section>
+      <h2>Tipos de empaquetado</h2>
+      <ul>
+        <li><strong>APK:</strong> paquete Android instalable (legacy, para pruebas y sideload).</li>
+        <li><strong>AAB:</strong> Android App Bundle (recomendado en Google Play; Google genera APKs optimizados por dispositivo).</li>
+        <li><strong>IPA:</strong> paquete iOS para distribución en App Store.</li>
+        <li><strong>PWA:</strong> Progressive Web App, instalable desde navegador (sin pasar por stores).</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Herramientas y procedimientos</h2>
+      <ul>
+        <li><strong>Android Studio:</strong> build, sign, testing, generación de AAB/APK.</li>
+        <li><strong>Capacitor / Cordova:</strong> empaquetan páginas web como apps nativas y permiten plugins nativos.</li>
+        <li><strong>PWABuilder:</strong> herramienta para empaquetar PWA y generar paquetes para stores.</li>
+        <li><strong>Firmado:</strong> las apps deben estar firmadas con keystore (Android) y certificados (iOS).</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Diferencias entre herramientas</h2>
+      <p>Capacitor e Ionic son ideales si tu app está construida en web y necesitas acceso nativo; React Native y Flutter compilan y renderizan UI más nativa con mejor performance generalmente.</p>
+    </section>
+
+    <section class="refs">
+      <h3>Recursos</h3>
+      <ul>
+        <li>Documentación de Android Studio y Google Play Console.</li>
+        <li>Guía de PWABuilder y Capacitor.</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>

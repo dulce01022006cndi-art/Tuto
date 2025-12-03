@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Gestión de sensores — Tutorial App</title>
+  <link rel="stylesheet" href="css/sensores.css">
+</head>
+<body>
+  <main class="wrap">
+    <a class="back" href="index.html">← Volver</a>
+    <h1>Gestión de sensores en dispositivos móviles</h1>
+
+    <section>
+      <h2>Tipos comunes de sensores</h2>
+      <ul>
+        <li><strong>Acelerómetro:</strong> mide aceleraciones lineales en los ejes (x, y, z). Se usa para detectar orientación, pasos o movimientos bruscos.</li>
+        <li><strong>Giroscopio:</strong> mide la rotación angular; se usa para calcular orientación fina y estabilización.</li>
+        <li><strong>Magnetómetro:</strong> sensor de campo magnético (brújula).</li>
+        <li><strong>Sensor de proximidad:</strong> detecta objetos cercanos (ej. apagar pantalla en llamadas).</li>
+        <li><strong>Sensor de luz ambiente:</strong> para ajustar brillo.</li>
+        <li><strong>GPS / GNSS:</strong> posicionamiento geográfico (puede consumir batería).</li>
+        <li><strong>Barómetro:</strong> mide presión atmosférica; útil para altitud aproximada.</li>
+        <li><strong>Sensor biométrico:</strong> huellas, reconocimiento facial (seguridad).</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Proceso de gestión de sensores</h2>
+      <ol>
+        <li><strong>Habilitación / permisos:</strong> solicitar permisos al usuario (ej. ubicación). En web, algunas APis requieren HTTPS y permisos en tiempo de ejecución.</li>
+        <li><strong>Obtención:</strong> leer datos con las APIs nativas: en Android/iOS se usan los SDKs; en web existen eventos como <code>devicemotion</code> y <code>deviceorientation</code>, y las Generic Sensor APIs (si el navegador las soporta).</li>
+        <li><strong>Procesamiento:</strong> filtrar ruido, aplicar filtros (media móvil, low-pass/high-pass), transformar coordenadas y detectar eventos (p. ej. caída libre, pasos, gesto).</li>
+        <li><strong>Uso responsable:</strong> optimizar frecuencia de muestreo para ahorrar batería y procesar en worker o backend cuando sea necesario.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Ejemplo práctico — Acelerómetro en la web</h2>
+<pre><code>// Ejemplo básico (compatibilidad varía)
+if('DeviceMotionEvent' in window){
+  window.addEventListener('devicemotion', (e) => {
+    const ax = e.accelerationIncludingGravity.x;
+    const ay = e.accelerationIncludingGravity.y;
+    const az = e.accelerationIncludingGravity.z;
+    // procesar valores
+  });
+}
+</code></pre>
+      <p>Para aplicaciones nativas (Android/iOS) se usan las clases nativas (SensorManager en Android, CoreMotion en iOS) que proporcionan más control y precisión.</p>
+    </section>
+
+    <section>
+      <h2>Buenas prácticas</h2>
+      <ul>
+        <li>Solicitar permisos sólo cuando se necesiten.</li>
+        <li>Reducir frecuencia de muestreo si no se requiere alta precisión.</li>
+        <li>Procesar datos pesados en Threads / Workers.</li>
+        <li>Informar al usuario sobre consumo de batería y privacidad.</li>
+      </ul>
+    </section>
+
+    <section class="refs">
+      <h3>Referencias y lecturas recomendadas</h3>
+      <ul>
+        <li>MDN — Device Motion and Orientation APIs (busca en MDN para ejemplos).</li>
+        <li>Documentación oficial de Android (SensorManager) y Apple (CoreMotion).</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>

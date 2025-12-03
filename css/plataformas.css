@@ -1,0 +1,6 @@
+:root{--red:#e11d48}
+*{box-sizing:border-box;font-family:Inter,Arial}
+body{margin:0;background:#fff;color:#111}
+.wrap{max-width:900px;margin:24px auto;padding:20px}
+.back{display:inline-block;margin-bottom:12px;color:#444;text-decoration:none}
+h1{color:var(--red)}
